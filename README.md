@@ -1,0 +1,2 @@
+# gamescreenstructure
+стартовий екран
