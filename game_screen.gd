@@ -8,10 +8,12 @@ func _ready() -> void:
 	
 func win_game():
 	print("Won level: ", currentLevel)
+	get_tree().change_scene_to_file("res://victory_screen.tscn")
 	pass
 
 func lose_game():
 	print("Lost level: ", currentLevel)
+	get_tree().change_scene_to_file("res://defaut_screen.tscn")
 	pass
 
 
